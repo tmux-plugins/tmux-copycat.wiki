@@ -27,6 +27,7 @@ Dummy examples (just for testing):
 
         set -g @copycat_search_D '^[[:digit:]]+'
 
-* `prefix + G` searches for git commit SHA1. Works for both the short (5 chars) and full (40 chars) versions.
+* `prefix + G` searches for git commit SHA1.
+  Works for both the short (5 chars) and full (40 chars) versions.
 
         set -g @copycat_search_G '\b[0-9a-f]{5,40}\b'
