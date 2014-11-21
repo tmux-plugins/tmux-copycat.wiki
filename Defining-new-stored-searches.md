@@ -5,7 +5,7 @@ After adding any of the below snippets, make sure to reload your tmux
 configuration:
 
     # type this in the terminal
-    $ tmux source-file ~/.tmux.conf`
+    $ tmux source-file ~/.tmux.conf
 
 Dummy examples:
 
