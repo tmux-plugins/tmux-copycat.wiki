@@ -7,7 +7,7 @@ configuration:
     # type this in the terminal
     $ tmux source-file ~/.tmux.conf
 
-Dummy examples:
+Dummy examples (just for testing):
 
 * `prefix + ctrl-t` example string search
 
@@ -17,7 +17,7 @@ Dummy examples:
 
         set -g @copycat_search_M-t 'regex search[[:alnum:]]\*'
 
-Useful searches:
+### Useful searches
 
 * `prefix + ctrl-e` in the Rails log output searches for previous request start
 
