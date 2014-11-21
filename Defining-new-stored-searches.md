@@ -9,11 +9,11 @@ configuration:
 
 Dummy examples:
 
-* `prefix + ctrl-t` searches for "search me" string
+* `prefix + ctrl-t` example string search
 
         set -g @copycat_search_C-t 'search me'
 
-* `prefix + alt-t` searches for defined regex
+* `prefix + alt-t` example regex search
 
         set -g @copycat_search_M-t 'regex search[[:alnum:]]\*'
 
