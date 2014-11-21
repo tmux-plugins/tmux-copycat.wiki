@@ -32,3 +32,6 @@ Dummy examples (just for testing):
   Works for both the short (5 chars) and full (40 chars) versions.
 
       set -g @copycat_search_G '\b[0-9a-f]{5,40}\b'
+
+
+Have your own custom search? Please share it in [the discussion](https://github.com/tmux-plugins/tmux-copycat/issues/57).
