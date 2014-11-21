@@ -23,11 +23,12 @@ Dummy examples (just for testing):
 
         set -g @copycat_search_C-e '^Processing[[:space:]]by[[:space:]][^[:space:]]*'
 
-* `prefix + D` searches for numbers at the *beginning* of line. Useful with `$ pgrep -lf process` command to quickly select process PID.
+* `prefix + D` searches for numbers at the *beginning* of line.<br/>
+  Useful with `$ pgrep -lf process` command to quickly select process PID.
 
         set -g @copycat_search_D '^[[:digit:]]+'
 
-* `prefix + G` searches for git commit SHA1.
+* `prefix + G` searches for git commit SHA1.<br/>
   Works for both the short (5 chars) and full (40 chars) versions.
 
         set -g @copycat_search_G '\b[0-9a-f]{5,40}\b'
