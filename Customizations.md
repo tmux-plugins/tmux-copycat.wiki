@@ -1,1 +1,1 @@
-This doc move [here](https://github.com/tmux-plugins/tmux-copycat/blob/master/docs/customizations.md)
+This doc move [here](https://github.com/tmux-plugins/tmux-copycat/blob/master/docs/customizations.md).
